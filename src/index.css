@@ -1,0 +1,266 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* ==========================================================================
+   * Colour: Brand & Status
+   * ========================================================================== */
+  --color-accent: #00855D;
+  --color-success: #059669;
+  --color-warning: #D97706;
+
+  /* ==========================================================================
+   * Colour: Category Colours (charts, icons, legends)
+   * ========================================================================== */
+  --color-chart-food: #006948;
+  --color-chart-transport: #0284C7;
+  --color-chart-shopping: #D97706;
+  --color-chart-bills: #7C3AED;
+  --color-chart-others: #64748B;
+
+  /* ==========================================================================
+   * Colour: Light Theme
+   * ========================================================================== */
+  --color-light-primary: #006948;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #00855D;
+  --color-light-on-primary-container: #F5FFF7;
+
+  --color-light-secondary: #3E6753;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #C0EDD3;
+  --color-light-on-secondary-container: #133C29;
+
+  --color-light-tertiary: #9B3E3B;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #BA5551;
+  --color-light-on-tertiary-container: #FFFBFF;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #F5FBF5;
+  --color-light-on-background: #171D19;
+  --color-light-surface: #F5FBF5;
+  --color-light-surface-dim: #D5DCD6;
+  --color-light-surface-bright: #F5FBF5;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #EFF5EF;
+  --color-light-surface-container: #E9EFE9;
+  --color-light-surface-container-high: #E4EAE4;
+  --color-light-surface-container-highest: #DEE4DE;
+  --color-light-on-surface: #171D19;
+  --color-light-surface-variant: #D8E6DC;
+  --color-light-on-surface-variant: #3D4A42;
+
+  --color-light-outline: #6D7A72;
+  --color-light-outline-variant: #BCCAC0;
+  --color-light-inverse-surface: #2C322E;
+  --color-light-inverse-on-surface: #ECF2EC;
+  --color-light-inverse-primary: #68DBA9;
+  --color-light-shadow: #000000;
+  --color-light-scrim: #000000;
+
+  /* ==========================================================================
+   * Colour: Dark Theme (defined for dark mode)
+   * ========================================================================== */
+  --color-dark-primary: #68DBA9;
+  --color-dark-on-primary: #003825;
+  --color-dark-primary-container: #25A475;
+  --color-dark-on-primary-container: #002114;
+
+  --color-dark-secondary: #A4D0B8;
+  --color-dark-on-secondary: #0C3726;
+  --color-dark-secondary-container: #28513E;
+  --color-dark-on-secondary-container: #C0EDD3;
+
+  --color-dark-tertiary: #FFB3AE;
+  --color-dark-on-tertiary: #601214;
+  --color-dark-tertiary-container: #DD706B;
+  --color-dark-on-tertiary-container: #420004;
+
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+
+  --color-dark-background: #0F1511;
+  --color-dark-on-background: #DEE4DE;
+  --color-dark-surface: #0F1511;
+  --color-dark-on-surface: #DEE4DE;
+  --color-dark-surface-dim: #0F1511;
+  --color-dark-surface-bright: #343B37;
+  --color-dark-surface-container-lowest: #0A0F0C;
+  --color-dark-surface-container-low: #171D19;
+  --color-dark-surface-container: #1B211D;
+  --color-dark-surface-container-high: #252B28;
+  --color-dark-surface-container-highest: #303632;
+  --color-dark-surface-variant: #3D4A42;
+  --color-dark-on-surface-variant: #BCCAC0;
+
+  --color-dark-outline: #87948B;
+  --color-dark-outline-variant: #3D4A42;
+  --color-dark-inverse-surface: #DEE4DE;
+  --color-dark-inverse-on-surface: #2C322E;
+  --color-dark-inverse-primary: #006C4A;
+
+  /* ==========================================================================
+   * Typography: Font Families
+   * ========================================================================== */
+  --font-display: "Wix Madefor Display", sans-serif;
+  --font-headline: "Wix Madefor Display", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-sans: "Instrument Sans", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  /* ==========================================================================
+   * Typography: Type Scale
+   * ========================================================================== */
+  --text-display-lg: 2.5rem;
+  --text-display-lg--line-height: 2.875rem;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 1.875rem;
+  --text-display-lg-mobile--line-height: 2.25rem;
+  --text-display-lg-mobile--letter-spacing: -0.4px;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-headline-lg: 1.75rem;
+  --text-headline-lg--line-height: 2.125rem;
+  --text-headline-lg--letter-spacing: -0.3px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 1.375rem;
+  --text-headline-md--line-height: 1.75rem;
+  --text-headline-md--letter-spacing: -0.2px;
+  --text-headline-md--font-weight: 700;
+
+  --text-title-lg: 1.125rem;
+  --text-title-lg--line-height: 1.5rem;
+  --text-title-lg--letter-spacing: -0.1px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.375rem;
+  --text-title-md--letter-spacing: 0;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 0.9375rem;
+  --text-body-lg--line-height: 1.375rem;
+  --text-body-lg--letter-spacing: 0;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 0.875rem;
+  --text-body-md--line-height: 1.25rem;
+  --text-body-md--letter-spacing: 0;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 0.8125rem;
+  --text-label-lg--line-height: 1.125rem;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 0.6875rem;
+  --text-label-sm--line-height: 1rem;
+  --text-label-sm--letter-spacing: 0.2px;
+  --text-label-sm--font-weight: 500;
+
+  --text-mono-sm: 0.75rem;
+  --text-mono-sm--line-height: 1rem;
+  --text-mono-sm--letter-spacing: 0;
+  --text-mono-sm--font-weight: 500;
+
+  /* ==========================================================================
+   * Corner Radius
+   * ========================================================================== */
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 22px;
+  --radius-full: 9999px;
+
+  /* ==========================================================================
+   * Spacing
+   * ========================================================================== */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 20px;
+  --spacing-section: 24px;
+  --spacing-page-margin: 20px;
+
+  /* ==========================================================================
+   * Motion
+   * ========================================================================== */
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+  --default-transition-duration: 120ms;
+  --default-transition-timing-function: ease-out;
+}
+
+@utility duration-state-change {
+  transition-duration: 120ms;
+}
+
+@utility duration-surface-enter {
+  transition-duration: 280ms;
+}
+
+@utility duration-surface-exit {
+  transition-duration: 160ms;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-light-background);
+    color: var(--color-light-on-background);
+    font-family: var(--font-body);
+  }
+
+  .dark html,
+  .dark body {
+    background-color: var(--color-dark-background);
+    color: var(--color-dark-on-background);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-light-primary);
+    outline-offset: 2px;
+  }
+
+  .dark :focus-visible {
+    outline-color: var(--color-dark-primary);
+  }
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+.material-symbols-outlined.icon-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
